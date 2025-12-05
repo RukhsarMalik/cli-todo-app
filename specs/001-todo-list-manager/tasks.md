@@ -22,11 +22,11 @@
 
 **Purpose**: Project initialization and basic structure
 
-- [ ] T001 Create project directory `todo_app/` and `tests/`.
-- [ ] T002 Create empty `todo_app/__init__.py` and `tests/__init__.py`.
-- [ ] T003 Create `requirements.txt` with `pytest` dependency at project root.
-- [ ] T004 Create `.gitignore` at project root to exclude common Python build/cache files (`__pycache__`, `.pytest_cache`, `*.pyc`, `todos.json`).
-- [ ] T005 Initialize `todo_app/main.py` as the application entry point with a basic `if __name__ == "__main__":` block.
+- [X] T001 Create project directory `todo_app/` and `tests/`.
+- [X] T002 Create empty `todo_app/__init__.py` and `tests/__init__.py`.
+- [X] T003 Create `requirements.txt` with `pytest` dependency at project root.
+- [X] T004 Create `.gitignore` at project root to exclude common Python build/cache files (`__pycache__`, `.pytest_cache`, `*.pyc`, `todos.json`).
+- [X] T005 Initialize `todo_app/main.py` as the application entry point with a basic `if __name__ == "__main__":` block.
 
 ---
 
@@ -36,9 +36,9 @@
 
 **⚠️ CRITICAL**: No user story work can begin until this phase is complete
 
-- [ ] T006 [P] Implement `Task` class in `todo_app/models.py`, including `id`, `title`, `description`, `created_date`, `completed` attributes, and methods for serialization/deserialization to/from a dictionary.
-- [ ] T007 [P] Implement initial `Storage` class in `todo_app/storage.py` with placeholder methods for `load_tasks()` (reads `todos.json`) and `save_tasks()` (writes to `todos.json`), handling empty/missing file gracefully.
-- [ ] T008 Configure initial `pytest` setup (e.g., `pytest.ini` for basic settings, if needed).
+- [X] T006 [P] Implement `Task` class in `todo_app/models.py`, including `id`, `title`, `description`, `created_date`, `completed` attributes, and methods for serialization/deserialization to/from a dictionary.
+- [X] T007 [P] Implement initial `Storage` class in `todo_app/storage.py` with placeholder methods for `load_tasks()` (reads `todos.json`) and `save_tasks()` (writes to `todos.json`), handling empty/missing file gracefully.
+- [X] T008 Configure initial `pytest` setup (e.g., `pytest.ini` for basic settings, if needed).
 
 **Checkpoint**: Foundation ready - user story implementation can now begin in parallel
 
@@ -54,15 +54,15 @@
 
 > **NOTE: Write these tests FIRST, ensure they FAIL before implementation**
 
-- [ ] T009 [P] [US1] Unit test `Task` class creation, attribute assignment, and serialization/deserialization in `tests/unit/test_models.py`.
-- [ ] T010 [P] [US1] Unit test `Storage.save_tasks` and `Storage.load_tasks` for new tasks and graceful handling of an empty/missing `todos.json` file in `tests/unit/test_storage.py`.
-- [ ] T011 [US1] Integration test the CLI's "Add Task" flow, verifying new tasks are added and persisted, in `tests/unit/test_cli.py`.
+- [X] T009 [P] [US1] Unit test `Task` class creation, attribute assignment, and serialization/deserialization in `tests/unit/test_models.py`.
+- [X] T010 [P] [US1] Unit test `Storage.save_tasks` and `Storage.load_tasks` for new tasks and graceful handling of an empty/missing `todos.json` file in `tests/unit/test_storage.py`.
+- [X] T011 [US1] Integration test the CLI's "Add Task" flow, verifying new tasks are added and persisted, in `tests/unit/test_cli.py`.
 
 ### Implementation for User Story 1
 
-- [ ] T012 [P] [US1] Implement `add_task` method in `todo_app/storage.py` to add a new `Task` object to the in-memory list and persist it to `todos.json`.
-- [ ] T013 [US1] Implement a CLI function in `todo_app/cli.py` to prompt the user for a task title and optional description, then call `storage.add_task`.
-- [ ] T014 [US1] Integrate the "Add Task" option into the main application menu loop in `todo_app/main.py`.
+- [X] T012 [P] [US1] Implement `add_task` method in `todo_app/storage.py` to add a new `Task` object to the in-memory list and persist it to `todos.json`.
+- [X] T013 [US1] Implement a CLI function in `todo_app/cli.py` to prompt the user for a task title and optional description, then call `storage.add_task`.
+- [X] T014 [US1] Integrate the "Add Task" option into the main application menu loop in `todo_app/main.py`.
 
 **Checkpoint**: At this point, User Story 1 should be fully functional and testable independently
 
@@ -76,15 +76,15 @@
 
 ### Tests for User Story 2 (MANDATORY) ⚠️
 
-- [ ] T015 [P] [US2] Unit test the sorting logic for a list of `Task` objects (by `created_date`) in `tests/unit/test_models.py`.
-- [ ] T016 [P] [US2] Unit test `Storage.load_tasks` when `todos.json` contains multiple tasks, verifying correct loading and deserialization, in `tests/unit/test_storage.py`.
-- [ ] T017 [US2] Integration test the CLI's "View All Tasks" flow, verifying correct display formatting and handling of an empty task list, in `tests/unit/test_cli.py`.
+- [X] T015 [P] [US2] Unit test the sorting logic for a list of `Task` objects (by `created_date`) in `tests/unit/test_models.py`.
+- [X] T016 [P] [US2] Unit test `Storage.load_tasks` when `todos.json` contains multiple tasks, verifying correct loading and deserialization, in `tests/unit/test_storage.py`.
+- [X] T017 [US2] Integration test the CLI's "View All Tasks" flow, verifying correct display formatting and handling of an empty task list, in `tests/unit/test_cli.py`.
 
 ### Implementation for User Story 2
 
-- [ ] T018 [P] [US2] Implement `get_all_tasks` method in `todo_app/storage.py` to retrieve all tasks from `todos.json`, load them, and return them sorted by `created_date`.
-- [ ] T019 [US2] Implement a CLI function in `todo_app/cli.py` to display the formatted list of tasks (ID, title, completion status) obtained from `storage.get_all_tasks`.
-- [ ] T020 [US2] Integrate the "View All Tasks" option into the main application menu loop in `todo_app/main.py`.
+- [X] T018 [P] [US2] Implement `get_all_tasks` method in `todo_app/storage.py` to retrieve all tasks from `todos.json`, load them, and return them sorted by `created_date`.
+- [X] T019 [US2] Implement a CLI function in `todo_app/cli.py` to display the formatted list of tasks (ID, title, completion status) obtained from `storage.get_all_tasks`.
+- [X] T020 [US2] Integrate the "View All Tasks" option into the main application menu loop in `todo_app/main.py`.
 
 **Checkpoint**: At this point, User Stories 1 AND 2 should both work independently
 
@@ -98,14 +98,14 @@
 
 ### Tests for User Story 3 (MANDATORY) ⚠️
 
-- [ ] T021 [P] [US3] Unit test `Storage.delete_task` for both existing and non-existent task IDs, verifying state changes in `todos.json`, in `tests/unit/test_storage.py`.
-- [ ] T022 [US3] Integration test the CLI's "Delete Task" flow, including the confirmation prompt and handling of non-existent IDs, in `tests/unit/test_cli.py`.
+- [X] T021 [P] [US3] Unit test `Storage.delete_task` for both existing and non-existent task IDs, verifying state changes in `todos.json`, in `tests/unit/test_storage.py`.
+- [X] T022 [US3] Integration test the CLI's "Delete Task" flow, including the confirmation prompt and handling of non-existent IDs, in `tests/unit/test_cli.py`.
 
 ### Implementation for User Story 3
 
-- [ ] T023 [P] [US3] Implement `delete_task` method in `todo_app/storage.py` to remove a task by its ID from the in-memory list and `todos.json`.
-- [ ] T024 [US3] Implement a CLI function for "Delete Task" in `todo_app/cli.py` to prompt the user for a task ID, ask for confirmation, and call `storage.delete_task`.
-- [ ] T025 [US3] Integrate the "Delete Task" option into the main application menu loop in `todo_app/main.py`.
+- [X] T023 [P] [US3] Implement `delete_task` method in `todo_app/storage.py` to remove a task by its ID from the in-memory list and `todos.json`.
+- [X] T024 [US3] Implement a CLI function for "Delete Task" in `todo_app/cli.py` to prompt the user for a task ID, ask for confirmation, and call `storage.delete_task`.
+- [X] T025 [US3] Integrate the "Delete Task" option into the main application menu loop in `todo_app/main.py`.
 
 **Checkpoint**: All user stories up to P1 should now be independently functional
 
@@ -119,14 +119,14 @@
 
 ### Tests for User Story 4 (MANDATORY) ⚠️
 
-- [ ] T026 [P] [US4] Unit test `Storage.update_task` for updating existing tasks (full and partial updates) and handling non-existent IDs, in `tests/unit/test_storage.py`.
-- [ ] T027 [US4] Integration test the CLI's "Update Task" flow, verifying correct updates and error handling for invalid IDs, in `tests/unit/test_cli.py`.
+- [X] T026 [P] [US4] Unit test `Storage.update_task` for updating existing tasks (full and partial updates) and handling non-existent IDs, in `tests/unit/test_storage.py`.
+- [X] T027 [US4] Integration test the CLI's "Update Task" flow, verifying correct updates and error handling for invalid IDs, in `tests/unit/test_cli.py`.
 
 ### Implementation for User Story 4
 
-- [ ] T028 [P] [US4] Implement `update_task` method in `todo_app/storage.py` to modify an existing task's title and/or description and persist changes.
-- [ ] T029 [US4] Implement a CLI function for "Update Task" in `todo_app/cli.py` to prompt for task ID, new title, and new description, then call `storage.update_task`.
-- [ ] T030 [US4] Integrate the "Update Task" option into the main application menu loop in `todo_app/main.py`.
+- [X] T028 [P] [US4] Implement `update_task` method in `todo_app/storage.py` to modify an existing task's title and/or description and persist changes.
+- [X] T029 [US4] Implement a CLI function for "Update Task" in `todo_app/cli.py` to prompt for task ID, new title, and new description, then call `storage.update_task`.
+- [X] T030 [US4] Integrate the "Update Task" option into the main application menu loop in `todo_app/main.py`.
 
 **Checkpoint**: User Stories 1, 2, 3, and 4 should all work independently
 
@@ -140,15 +140,15 @@
 
 ### Tests for User Story 5 (MANDATORY) ⚠️
 
-- [ ] T031 [P] [US5] Unit test `Task` class method for toggling completion status in `tests/unit/test_models.py`.
-- [ ] T032 [P] [US5] Unit test `Storage.toggle_task_completion` for existing and non-existent task IDs, verifying state changes in `todos.json`, in `tests/unit/test_storage.py`.
-- [ ] T033 [US5] Integration test the CLI's "Mark as Complete" flow, verifying status changes and handling of invalid IDs, in `tests/unit/test_cli.py`.
+- [X] T031 [P] [US5] Unit test `Task` class method for toggling completion status in `tests/unit/test_models.py`.
+- [X] T032 [P] [US5] Unit test `Storage.toggle_task_completion` for existing and non-existent task IDs, verifying state changes in `todos.json`, in `tests/unit/test_storage.py`.
+- [X] T033 [US5] Integration test the CLI's "Mark as Complete" flow, verifying status changes and handling of invalid IDs, in `tests/unit/test_cli.py`.
 
 ### Implementation for User Story 5
 
-- [ ] T034 [P] [US5] Implement `toggle_task_completion` method in `todo_app/storage.py` to change a task's `completed` status and persist changes.
-- [ ] T035 [US5] Implement a CLI function for "Mark as Complete" in `todo_app/cli.py` to prompt for a task ID and call `storage.toggle_task_completion`.
-- [ ] T036 [US5] Integrate the "Mark as Complete" option into the main application menu loop in `todo_app/main.py`.
+- [X] T034 [P] [US5] Implement `toggle_task_completion` method in `todo_app/storage.py` to change a task's `completed` status and persist changes.
+- [X] T035 [US5] Implement a CLI function for "Mark as Complete" in `todo_app/cli.py` to prompt for a task ID and call `storage.toggle_task_completion`.
+- [X] T036 [US5] Integrate the "Mark as Complete" option into the main application menu loop in `todo_app/main.py`.
 
 **Checkpoint**: All user stories are now independently functional
 
@@ -158,11 +158,11 @@
 
 **Purpose**: Improvements that affect multiple user stories and overall quality.
 
-- [ ] T037 [P] Review and refine all user-facing error handling messages and input validation across `todo_app/cli.py`.
-- [ ] T038 Refactor common input validation logic into reusable utility functions within `todo_app/cli.py` or a new `todo_app/utils.py`.
-- [ ] T039 Review `specs/001-todo-list-manager/quickstart.md` and update it with final, accurate application usage details, including example inputs/outputs.
-- [ ] T040 Final code cleanup, ensuring adherence to PEP 8 style guidelines, and adding necessary comments/docstrings for clarity.
-- [ ] T041 Run all unit tests and generate a code coverage report, ensuring 90%+ coverage for `todo_app/` components.
+- [X] T037 [P] Review and refine all user-facing error handling messages and input validation across `todo_app/cli.py`.
+- [X] T038 Refactor common input validation logic into reusable utility functions within `todo_app/cli.py` or a new `todo_app/utils.py`.
+- [X] T039 Review `specs/001-todo-list-manager/quickstart.md` and update it with final, accurate application usage details, including example inputs/outputs.
+- [X] T040 Final code cleanup, ensuring adherence to PEP 8 style guidelines, and adding necessary comments/docstrings for clarity.
+- [X] T041 Run all unit tests and generate a code coverage report, ensuring 90%+ coverage for `todo_app/` components.
 
 ---
 

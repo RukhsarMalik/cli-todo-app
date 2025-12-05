@@ -40,11 +40,38 @@ This will launch the interactive command-line interface.
 
 Once the application is running, you will be presented with a main menu. Follow the numbered prompts to perform actions:
 
-1.  **Add Task**: Choose the "Add Task" option, then enter the task title and an optional description when prompted.
-2.  **View All Tasks**: Choose the "View All Tasks" option to see your current list of to-dos.
-3.  **Delete Task**: Choose the "Delete Task" option, then enter the ID of the task you wish to remove. Confirm your choice when prompted.
-4.  **Update Task**: Choose the "Update Task" option, then enter the ID of the task to modify, followed by the new title and/or description.
-5.  **Mark as Complete**: Choose the "Mark as Complete" option, then enter the ID of the task whose status you wish to toggle.
+```
+Todo List Manager started.
+
+--- Main Menu ---
+1. Add Task
+2. View All Tasks
+3. Delete Task
+4. Update Task
+5. Mark as Complete/Incomplete
+0. Exit
+Enter your choice:
+```
+
+1.  **Add Task**: Choose option `1`.
+    ```
+    Enter your choice: 1
+    Enter task title: Buy Groceries
+    Enter task description (optional): Milk, eggs, bread
+    Task 'Buy Groceries' added.
+    ```
+2.  **View All Tasks**: Choose option `2`.
+    ```
+    Enter your choice: 2
+
+    --- Your Tasks ---
+    [ ] a1b2c3d4... | Buy Groceries
+        Description: Milk, eggs, bread
+    ------------------
+    ```
+3.  **Delete Task**: Choose option `3`, then enter the ID of the task you wish to remove. Confirm your choice when prompted.
+4.  **Update Task**: Choose option `4`, then enter the ID of the task to modify, followed by the new title and/or description.
+5.  **Mark as Complete**: Choose option `5`, then enter the ID of the task whose status you wish to toggle.
 
 The application will automatically save your tasks to `todos.json` in the application's root directory.
 
